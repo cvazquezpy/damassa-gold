@@ -1,32 +1,32 @@
 {
-  "cotizacionOro": "3779.08",
+  "cotizacionOro": "3779.74",
   "cotizacionUsd": "6120",
-  "actualizado": "2026-12-07T22:40:18.228Z",
+  "actualizado": "2026-12-07T22:46:03.845Z",
   "listaTipos": [
     {
       "identificacion": "Oro 24k",
-      "compra": "647439",
-      "venta": "666862"
+      "compra": "647552",
+      "venta": "666979"
     },
     {
       "identificacion": "Oro 22k",
-      "compra": "593486",
-      "venta": "611291"
+      "compra": "593590",
+      "venta": "611397"
     },
     {
       "identificacion": "Oro 18k",
-      "compra": "485579",
-      "venta": "500147"
+      "compra": "485664",
+      "venta": "500234"
     },
     {
       "identificacion": "Chafa Italiana",
-      "compra": "485579",
-      "venta": "500147"
+      "compra": "485664",
+      "venta": "500234"
     },
     {
       "identificacion": "Chafa Nacional",
-      "compra": "431626",
-      "venta": "444575"
+      "compra": "431702",
+      "venta": "444653"
     }
   ]
 }
